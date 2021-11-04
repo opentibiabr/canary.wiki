@@ -15,7 +15,7 @@ Git will be used to download the source code, and CMake will be used to generate
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade
-sudo apt-get install git cmake build-essential libluajit-5.1-dev zip ca-certificates curl zip unzip tar pkg-config
+sudo apt-get install git cmake build-essential libluajit-5.1-dev ca-certificates curl zip unzip tar pkg-config
 ```
 
 Install vcpkg
