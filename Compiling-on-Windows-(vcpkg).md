@@ -2,7 +2,7 @@
 
 To compile on Windows, you will need to download and install:
 * [Git](https://git-scm.com/download/win)
-* [Visual Studio 2019 Community](https://www.visualstudio.com/vs/) (compiler)
+* [Visual Studio 2022 Community](https://www.visualstudio.com/vs/) (compiler and english language pack)
 * [vcpkg](https://github.com/Microsoft/vcpkg) (package manager)
 
 #### 2. Set up vcpkg
