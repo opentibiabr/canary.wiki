@@ -21,6 +21,7 @@ sudo apt-get install git cmake build-essential libluajit-5.1-dev ca-certificates
 Install vcpkg
 
 ```
+cd ~
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 ./bootstrap-vcpkg.sh
@@ -52,7 +53,7 @@ git checkout master
 
 ```
 mkdir build && cd build
-cmake -DCMAKE_TOOLCHAIN_FILE=../../vcpkg/scripts/buildsystems/vcpkg.cmake ..
+cmake -DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake ..
 make -j`nproc`
 ```
 
