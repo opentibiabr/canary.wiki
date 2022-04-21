@@ -27,21 +27,21 @@ cd vcpkg
 
     git clone --recursive https://github.com/opentibiabr/canary.git
 
-#### 4. Install libraries
+#### 4. Integration of vcpkg into Visual Studio
 
-Choose one set of libraries, depending on the target platform and execute the following in _cmd_ or _Powershell_:
+Execute the following command in _Powershell_ to make libraries available to Visual Studio:
 
-      .\vcpkg --triplet x64-windows install boost-asio boost-filesystem boost-iostreams boost-lockfree boost-system boost-variant cryptopp curl jsoncpp libmariadb luajit mpir pugixml spdlog
+       .\vcpkg integrate install
 
-* Make libraries available to Visual Studio: 
+Execute the following command in _Powershell_ to set vcpkg environment variable:
 
-      .\vcpkg integrate install
+      [System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
 
 #### 5. Build
 
 1. Open Visual Studio. In "**Get started**", select "**Open a local folder**" and open the server main folder.
 
-2. Wait for the Visual Studio to load. It will automatically generate the cmake cache, make sure you have all libs installed in vcpkg, as it will check them during the first installation of cmake (Be patient, the first cache may take a few minutes).
+2. Wait for the Visual Studio to load. It will automatically install the libraries and generate the cmake cache. (Be patient, the first cache may take a few minutes).
 
 3. After the cmake cache is successfully generated, you can compile the server by going to the menu **Build** and choose **Build All**.
 
