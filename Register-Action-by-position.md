@@ -1,3 +1,5 @@
+Action Position
+
 ## With this method, we can register action scripts without needing the action id/unique id or the item being on the map, as there is also a second parameter that creates the item (if it doesn't exist).
 
 * This is a example script on how to use register mode by position
