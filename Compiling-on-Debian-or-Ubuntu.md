@@ -4,7 +4,7 @@
 
 - Windows 10
 - Debian 10 and 11
-- Ubuntu 18.04 and 20.04
+- Ubuntu 20.04 and 22.04
 
 ## 1. Install the required software
 
@@ -15,7 +15,7 @@ Git will be used to download the source code, and CMake will be used to generate
 ```
 sudo apt-get update
 sudo apt-get dist-upgrade
-sudo apt-get install git cmake build-essential libluajit-5.1-dev ca-certificates curl zip unzip tar pkg-config ninja-build
+sudo apt-get install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache linux-headers-$(uname -r)
 ```
 
 Install vcpkg
@@ -38,7 +38,7 @@ cd canary
 ## 3. Checkout nightly branch (optional)
 
 ```
-git checkout master
+git checkout main
 ```
 
 ## 4. Folder structure
@@ -53,8 +53,8 @@ git checkout master
 
 ```
 mkdir build && cd build
-cmake -DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake ..
-make -j`nproc`
+cmake -DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake .. --preset linux-release
+cmake --build linux-release
 ```
 
 > -- Running vcpkg install 
