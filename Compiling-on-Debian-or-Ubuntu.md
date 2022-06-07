@@ -19,6 +19,7 @@ sudo apt-get install git cmake build-essential autoconf libtool ca-certificates 
 ```
 
 Update cmake
+
 ```
 sudo apt remove --purge cmake
 hash -r
