@@ -18,7 +18,7 @@ sudo apt-get dist-upgrade
 sudo apt-get install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache linux-headers-$(uname -r)
 ```
 
-Ubuntu 20.04 - Update gcc
+Update gcc
 
 ```
 sudo apt install gcc-11 g++-11
