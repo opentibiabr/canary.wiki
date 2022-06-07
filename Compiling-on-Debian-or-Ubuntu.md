@@ -18,6 +18,15 @@ sudo apt-get dist-upgrade
 sudo apt-get install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache linux-headers-$(uname -r)
 ```
 
+Update cmake
+```
+sudo apt remove --purge cmake
+hash -r
+apt-get install snapd
+sudo snap install cmake --classic
+cmake --version
+```
+
 Update gcc
 
 ```
