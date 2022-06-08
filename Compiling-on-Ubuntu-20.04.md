@@ -3,8 +3,7 @@
 ## Supported OS
 
 - Windows 10
-- Debian 11
-- Ubuntu 22.04
+- Ubuntu 20.04
 
 ## 1. Install the required software
 
@@ -31,6 +30,8 @@ cmake --version
 Update gcc
 
 ```
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test -y
+sudo apt update
 sudo apt install gcc-11 g++-11
 sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-11 100 --slave /usr/bin/g++ g++ /usr/bin/g++-11 --slave /usr/bin/gcov gcov /usr/bin/gcov-11
 sudo update-alternatives --set gcc /usr/bin/gcc-11
