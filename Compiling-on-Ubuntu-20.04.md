@@ -12,9 +12,9 @@ The following command will install Git, CMake, a compiler and the libraries used
 Git will be used to download the source code, and CMake will be used to generate the build files.
 
 ```
-sudo apt-get update
-sudo apt-get dist-upgrade
-sudo apt-get install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache linux-headers-$(uname -r)
+sudo apt update
+sudo apt dist-upgrade
+sudo apt install git cmake build-essential autoconf libtool ca-certificates curl zip unzip tar pkg-config ninja-build ccache linux-headers-$(uname -r)
 ```
 
 Update cmake
@@ -22,7 +22,7 @@ Update cmake
 ```
 sudo apt remove --purge cmake
 hash -r
-apt-get install snapd
+sudo apt install snapd
 sudo snap install cmake --classic
 cmake --version
 ```
