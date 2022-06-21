@@ -2,7 +2,6 @@
 
 ## Supported OS
 
-- Windows 10
 - Ubuntu 20.04
 
 ## 1. Install the required software
