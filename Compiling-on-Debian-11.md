@@ -2,7 +2,6 @@
 
 ## Supported OS
 
-- Windows 10
 - Debian 11
 
 ## 1. Install the required software
