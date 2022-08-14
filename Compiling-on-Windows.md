@@ -18,7 +18,7 @@ cd C:\
 Then you can safely proceed with configuring vcpkg:
 
 ```
-git clone https://github.com/Microsoft/vcpkg
+git clone https://github.com/opentibiabr/vcpkg
 cd vcpkg
 .\bootstrap-vcpkg.bat
 ```
