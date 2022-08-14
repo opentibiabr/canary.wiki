@@ -44,7 +44,7 @@ Install vcpkg
 
 ```
 cd ~
-git clone https://github.com/microsoft/vcpkg
+git clone https://github.com/opentibiabr/vcpkg
 cd vcpkg
 ./bootstrap-vcpkg.sh
 cd ..
