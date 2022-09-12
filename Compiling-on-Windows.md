@@ -30,7 +30,7 @@ Execute the following command in _Powershell_ to make libraries available to Vis
 
        .\vcpkg integrate install
 
-Execute the following command in _Powershell_ to set vcpkg environment variable:
+Execute the following command in _Powershell_ with Administrator permission to set vcpkg environment variable:
 
       [System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
 
