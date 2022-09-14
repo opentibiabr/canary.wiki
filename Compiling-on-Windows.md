@@ -1,11 +1,13 @@
-#### 1. Download/install the required software
+# Canary
+
+## 1. Download/install the required software
 
 To compile on Windows, you will need to download and install:
 * [Git](https://git-scm.com/download/win)
 * [Visual Studio 2022 Community](https://visualstudio.microsoft.com/vs/) (compiler and english language pack)
 * [vcpkg](https://github.com/Microsoft/vcpkg) (package manager)
 
-#### 2. Set up vcpkg
+## 2. Set up vcpkg
 
 Make sure to follow full installation of `vcpkg`, per [Official Quickstart](https://github.com/Microsoft/vcpkg#quick-start) execute the following in _Powershell_:
 
@@ -20,11 +22,11 @@ cd vcpkg
 .\bootstrap-vcpkg.bat
 ```
 
-#### 3. Download the source code
+## 3. Download the source code
 
     git clone --recursive https://github.com/opentibiabr/canary.git
 
-#### 4. Integration of vcpkg into Visual Studio
+## 4. Integration of vcpkg into Visual Studio
 
 Execute the following command in _Powershell_ to make libraries available to Visual Studio:
 
@@ -34,7 +36,7 @@ Execute the following command in _Powershell_ with Administrator permission to s
 
       [System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
 
-#### 5. Build
+## 5. Build
 
 1. Open Visual Studio. In "**Get started**", select "**Open a local folder**" and open the server main folder.
 
