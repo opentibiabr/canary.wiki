@@ -3,6 +3,7 @@
 ## Supported OS
 
 - Windows 10
+- Windows 11
 
 ## 1. Install the required software
 
