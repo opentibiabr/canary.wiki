@@ -27,7 +27,7 @@ hash -r
 2 - Prepare for installation:
 sudo apt update && sudo apt install -y software-properties-common lsb-release && sudo apt clean all
 
-3 -Obtain a copy of kitware's signing key:
+3 - Obtain a copy of kitware's signing key:
 wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | gpg --dearmor - | sudo tee /etc/apt/trusted.gpg.d/kitware.gpg >/dev/null
 
 4 - Add kitware's repository to your sources list:
