@@ -3,6 +3,7 @@
 ## Supported OS
 
 - Windows 10
+- Windows 11
 
 ## 1. Install the required software
 
@@ -19,10 +20,30 @@ sudo apt install git cmake build-essential autoconf libtool ca-certificates curl
 Update cmake
 
 ```
+1 - Uninstall the default version provided by Ubuntu's package manager and configuration:
+sudo apt purge --auto-remove cmake
+hash -r
+
+2 - Prepare for installation:
+sudo apt update && sudo apt install -y software-properties-common lsb-release && sudo apt clean all
+
+3 -Obtain a copy of kitware's signing key:
+wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | gpg --dearmor - | sudo tee /etc/apt/trusted.gpg.d/kitware.gpg >/dev/null
+
+4 - Add kitware's repository to your sources list:
+sudo apt-add-repository "deb https://apt.kitware.com/ubuntu/ $(lsb_release -cs) main"
+
+5 - Install the kitware-archive-keyring package:
+sudo apt update && sudo apt install kitware-archive-keyring && sudo rm /etc/apt/trusted.gpg.d/kitware.gpg
+
+6 - Verify key signature:
 sudo apt update
-sudo apt install apt-transport-https ca-certificates gnupg software-properties-common wget
-wget -O - https://apt.kitware.com/keys/kitware-archive-latest.asc 2>/dev/null | sudo apt-key add -
-sudo apt-add-repository 'deb https://apt.kitware.com/ubuntu/ bionic main'
+Note: If running sudo apt update gets the following error:
+The following signatures couldn't be verified because the public key is not available: NO_PUBKEY 42D5A192B819C5DA
+Copy the public key 42D5A192B819C5DA and run this command:
+sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys 42D5A192B819C5DA
+
+7 - Install CMake:
 sudo apt update
 sudo apt install cmake
 cmake --version
