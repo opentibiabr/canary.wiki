@@ -16,7 +16,7 @@ To open Powershell navigate to your desired directory e.g. `C:\` and choose `Ope
 Then you can safely proceed with configuring vcpkg:
 
 
-```
+```powershell
 git clone https://github.com/microsoft/vcpkg
 cd vcpkg
 .\bootstrap-vcpkg.bat
@@ -34,9 +34,10 @@ cd vcpkg
 ```
 
 ## 4. Download the source code
-
+```powershell
     cd C:\
     git clone --recursive https://github.com/opentibiabr/canary.git
+```
 
 ## 5. Build
 
