@@ -23,12 +23,14 @@ cd vcpkg
 .\vcpkg integrate install
 ```
 
-## 3. Integration of vcpkg into Visual Studio
-
-Execute the following command in _Powershell_ with Administrator permission to set vcpkg environment variable:
-
+## 3. Install dependencies (vcpkg libraries)
+### For x64 processor:
+```powershell
+.\vcpkg install --triplet x64-windows asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir
 ```
-[System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
+#### For x86 processor:
+```powershell
+.\vcpkg install asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir
 ```
 
 ## 4. Download the source code
@@ -38,10 +40,8 @@ Execute the following command in _Powershell_ with Administrator permission to s
 
 ## 5. Build
 
-1. Open Visual Studio. In "**Get started**", select "**Open a local folder**" and open the server main folder.
+1. Open "**vcxproj/canary.sln**", wait for Visual Studio to open and load.. In "**Build**", select "**Build All**" or "**Build Solution**".
 
-2. Wait for the Visual Studio to load. It will automatically install the libraries and generate the cmake cache. (Be patient, the first cache may take a few minutes).
-
-3. After the cmake cache is successfully generated, you can compile the server by going to the menu **Build** and choose **Build All**.
+2. Wait for the compilation to finish, the executable and dlls will be generated in the server's main folder.
 
 ---
