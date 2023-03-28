@@ -24,7 +24,7 @@ cd vcpkg
 .\vcpkg integrate install
 ```
 
-## 3. Installation of dependencies (libraries)
+## 3. Configure vcpkg root
 
 Execute the following command in _Powershell_ with Administrator permission to set vcpkg environment variable:
 
