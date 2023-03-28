@@ -38,6 +38,6 @@ Execute the following command in _Powershell_ with Administrator permission to s
 
 1. Open "**vcxproj/canary.sln**", wait for Visual Studio to open and load.. In "**Build**", select "**Build All**" or "**Build Solution**".
 
-2. Wait for the cache from vcpkg manifest to be generated and the compilation to start, the executable and dlls will be generated in the server's main folder.
+2. Wait for the cache from vcpkg manifest to be generated and install libraries and the compilation to finish, the executable and dlls will be generated in the server's main folder.
 
 ---
