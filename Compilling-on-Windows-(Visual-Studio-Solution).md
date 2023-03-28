@@ -28,26 +28,16 @@ Execute the following command in _Powershell_ with Administrator permission to s
 [System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
 ```
 
-## 3. Install dependencies (vcpkg libraries)
-### For x64 processor:
-```powershell
-.\vcpkg install --triplet x64-windows asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir
-```
-#### For x86 processor:
-```powershell
-.\vcpkg install asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir
-```
-
-## 4. Download the source code
+## 3. Download the source code
 ```powershell
     cd C:\
     git clone --recursive https://github.com/opentibiabr/canary.git
 ```
 
-## 5. Build
+## 4. Build
 
 1. Open "**vcxproj/canary.sln**", wait for Visual Studio to open and load.. In "**Build**", select "**Build All**" or "**Build Solution**".
 
-2. Wait for the compilation to finish, the executable and dlls will be generated in the server's main folder.
+2. Wait for the cache from vcpkg manifest to be generated and the compilation to start, the executable and dlls will be generated in the server's main folder.
 
 ---
