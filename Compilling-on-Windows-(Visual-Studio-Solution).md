@@ -1,4 +1,4 @@
-# Canary
+# Microsoft Visual Studio 2022 with Solution
 
 ## 1. Download/install the required software
 
