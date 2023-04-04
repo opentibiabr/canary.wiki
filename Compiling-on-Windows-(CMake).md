@@ -24,21 +24,19 @@ cd vcpkg
 .\vcpkg integrate install
 ```
 
-## 3. Configure vcpkg root
-
 Execute the following command in _Powershell_ with Administrator permission to set vcpkg environment variable:
 
 ```powershell
 [System.Environment]::SetEnvironmentVariable('VCPKG_ROOT','C:\vcpkg', [System.EnvironmentVariableTarget]::Machine)
 ```
 
-## 4. Download the source code
+## 3. Download the source code
 ```powershell
     cd C:\
     git clone --recursive https://github.com/opentibiabr/canary.git
 ```
 
-## 5. Build
+## 4. Build
 
 1. Open Visual Studio. In "**Get started**", select "**Open a local folder**" and open the server main folder.
 
