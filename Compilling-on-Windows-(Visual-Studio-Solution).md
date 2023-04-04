@@ -30,14 +30,21 @@ Execute the following command in _Powershell_ with Administrator permission to s
 
 ## 3. Download the source code
 ```powershell
-    cd C:\
-    git clone --recursive https://github.com/opentibiabr/canary.git
+cd C:\
+git clone --recursive https://github.com/opentibiabr/canary.git
 ```
 
-## 4. Build
+## 4. Install libraries
 
-1. Open "**vcxproj/canary.sln**", wait for Visual Studio to open and load.. In "**Build**", select "**Build All**" or "**Build Solution**".
+The libs are installed automatically following the next step.
 
-2. Wait for the cache from vcpkg manifest to be generated and install libraries and the compilation to finish, the executable and dlls will be generated in the server's main folder.
+
+## 5. Build
+
+1. Open **```vcxproj/canary.sln```**. This should launch Visual Studio.
+
+1. Choose build configuration from the drop downs (Release and x64).
+
+1. To start compiling **press F7**.
 
 ---
