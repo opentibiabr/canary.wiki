@@ -7,15 +7,15 @@ Allows you to configure stack sizes in `items.xml`
 ```xml
 	<item id="22721" article="a" name="gold token" plural="gold tokens">
 		<attribute key="weight" value="1"/>
-		<attribute key="stacksize" value="100"/>
+		<attribute key="stacksize" value="50"/>
 	</item>
 	<item id="22722" article="a" name="copper token" plural="copper tokens">
 		<attribute key="weight" value="20"/>
-		<attribute key="stacksize" value="250"/>
+		<attribute key="stacksize" value="100"/>
 	</item>
 	<item id="22723" article="a" name="platinum token" plural="platinum tokens">
 		<attribute key="weight" value="20"/>
-		<attribute key="stacksize" value="50"/>
+		<attribute key="stacksize" value="250"/>
 	</item>
 ```
 
