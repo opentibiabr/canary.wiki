@@ -19,6 +19,10 @@ Allows you to configure stack sizes in `items.xml`
 	</item>
 ```
 
-Please note that the stack size is limited to 255, and any items exceeding this limit will be placed in a new stack. The provided example demonstrates the effect of stack sizes, such as when creating 1000 brown mushrooms, which are organized into multiple stacks as depicted in the accompanying image.
+Please note that the stack size is limited to 255, and any items exceeding this limit will be placed in a new stack.
+NOTE: If an amount greater than 255 is entered, a console warning will be issued indicating that it is not possible.
+
+The provided example demonstrates the effect of stack sizes, such as when creating 1000 brown mushrooms, which are organized into multiple stacks as depicted in the accompanying image.
+
 ![image](https://github.com/opentibiabr/canary/assets/8551443/4601e170-df20-46aa-b5e0-ab54760dd5b4)
 
