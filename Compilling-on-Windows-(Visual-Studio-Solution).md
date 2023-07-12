@@ -35,9 +35,11 @@ git clone --recursive https://github.com/opentibiabr/canary.git
 ```
 
 ## 4. Install libraries
+For x64:
+.\vcpkg install --triplet x64-windows asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir abseil
 
-The libs are installed automatically following the next step.
-
+For x86:
+.\vcpkg install asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir abseil
 
 ## 5. Build
 
