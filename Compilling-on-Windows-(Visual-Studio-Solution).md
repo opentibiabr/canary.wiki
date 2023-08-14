@@ -40,7 +40,7 @@ Choose one set of libraries, depending on the target platform and execute the fo
 
 - For 64-bit (x64) build:
 ```
-.\vcpkg install --triplet x64-windows asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir abseil argon2
+.\vcpkg install --triplet x64-windows asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir abseil argon2 eventpp bext-di
 ```
 
 - For 32-bit (x86) build:
