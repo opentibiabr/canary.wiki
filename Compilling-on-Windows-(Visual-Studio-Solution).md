@@ -36,19 +36,7 @@ git clone --recursive https://github.com/opentibiabr/canary.git
 
 ## 4. Install libraries
 
-Choose one set of libraries, depending on the target platform and execute the following in _Powershell_:
-
-- For 64-bit (x64) build:
-```
-cd C:\vcpkg
-.\vcpkg install --triplet x64-windows asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir abseil argon2 eventpp bext-di
-```
-
-- For 32-bit (x86) build:
-```
-cd C:\vcpkg
-.\vcpkg install asio pugixml spdlog curl jsoncpp protobuf parallel-hashmap magic-enum mio luajit libmariadb mpir abseil argon2 eventpp bext-di
-```
+The libs are installed automatically following the next step.
 
 ## 5. Build
 
