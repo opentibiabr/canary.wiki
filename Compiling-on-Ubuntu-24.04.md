@@ -2,7 +2,7 @@
 
 ## Supported OS
 
-- Ubuntu 22.04
+- Ubuntu 24.04
 
 ## 1. Install the required software
 
