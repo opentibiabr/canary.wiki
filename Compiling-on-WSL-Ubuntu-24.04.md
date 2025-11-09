@@ -47,6 +47,30 @@ cd vcpkg
 cd ..
 ```
 
+
+### Configure environment for vcpkg (important)
+
+To ensure **CMake presets and CLion detect vcpkg automatically without modifying the preset**, export `VCPKG_ROOT` globally for the user:
+
+```sh
+mkdir -p ~/.config/environment.d
+echo 'VCPKG_ROOT=$HOME/vcpkg' > ~/.config/environment.d/10-vcpkg.conf
+```
+
+Now **logout and login again** (or reboot), then verify:
+
+```sh
+echo $VCPKG_ROOT
+# Expected output:
+# /home/<user>/vcpkg
+```
+
+Also validate the toolchain file exists:
+
+```sh
+test -f "$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake" && echo "vcpkg OK" || echo "vcpkg not found"
+```
+
 ## 2. Download the source code
 
 ```
@@ -72,7 +96,7 @@ git checkout main
 
 ```
 mkdir build && cd build
-cmake -DCMAKE_TOOLCHAIN_FILE=~/vcpkg/scripts/buildsystems/vcpkg.cmake .. --preset linux-release -DTOGGLE_BIN_FOLDER=ON
+cmake -DCMAKE_TOOLCHAIN_FILE=$VCPKG_ROOT/scripts/buildsystems/vcpkg.cmake .. --preset linux-release -DTOGGLE_BIN_FOLDER=ON
 cmake --build linux-release -j4
 ```
 
