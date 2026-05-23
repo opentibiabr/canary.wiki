@@ -72,7 +72,7 @@
 #### Since this [commit](https://github.com/opentibiabr/canary/commit/68d0475cf2bd9ee6295f00ef644a9b7bd4d67e6f), Canary is not using items.otb anymore, now use the appearances.dat. Using protobuf files instead of old .otb file looks like the best approach to keep the repository most updated as possible.
 
 * If you just want to keep your assets the same as global, you can just simple copy the 'appearances-xyz.dat' file from the client's /assets/ folder, rename it to 'appearances.dat' and paste on "/data/items/" on the server and it's already up-to-date.
-* If you want to customize the client assets you can use [Assets Editor.](https://docs.opentibiabr.com/opentibiabr/downloads/tools/editors#assets-editor) On Assets Editor open your client 15+ /assets/ folder, edit/add/remove anything you want on it, save and compile it. After that you just go to you client /assets/ folder, make a copy of the appearances-xyz.dat, paste on "/data/items/" on the server and rename it to 'appearances.dat'.
+* If you want to customize the client assets you can use [Assets Editor.](https://github.com/Arch-Mina/Assets-Editor) On Assets Editor open your client 15+ /assets/ folder, edit/add/remove anything you want on it, save and compile it. After that you just go to you client /assets/ folder, make a copy of the appearances-xyz.dat, paste on "/data/items/" on the server and rename it to 'appearances.dat'.
 
 </details>
 
